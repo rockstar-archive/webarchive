@@ -1,14 +1,20 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <script>
-      const newBase = "https://rockstar-archive.h0rizon.dev/webarchive";
-      const path = window.location.pathname.replace(/^\/webarchive/, "");
-      window.location.replace(newBase + path);
-    </script>
-  </head>
-  <body>
-    Redirecting…
-  </body>
-</html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting…</title>
+
+  <!-- Instant redirect -->
+  <script>
+    window.location.replace("https://rockstar-archive.github.io/archive.html");
+  </script>
+
+  <!-- Fallback if JS is disabled -->
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://rockstar-archive.github.io/archive.html">
+  </noscript>
+</head>
+<body>
+  Redirecting…
+</body>
+</html>   
